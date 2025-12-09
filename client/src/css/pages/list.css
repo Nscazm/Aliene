@@ -1,0 +1,9 @@
+.incident-list {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  padding: 0 1em;
+}

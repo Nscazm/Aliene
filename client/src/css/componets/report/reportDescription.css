@@ -1,0 +1,22 @@
+.reportDescription {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 10px;
+  padding: 2em;
+  margin: 1em;
+  height: 70%;
+  width: 40%;
+  h2 {
+    border-bottom: 1px solid black;
+    padding-bottom: 0.5em;
+  }
+  textarea {
+    height: 100%;
+    border-radius: 5px;
+    padding: 1em;
+    resize: none;
+    font-size: 16px;
+    font-family: system-ui, Helvetica, sans-serif;
+  }
+}

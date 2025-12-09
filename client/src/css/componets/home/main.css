@@ -1,0 +1,36 @@
+.main-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 70%;
+  height: 100%;
+  h1 {
+    text-align: center;
+  }
+  p {
+    margin-top: -6px;
+    margin-bottom: 2em;
+    text-align: center;
+    font-size: 18px;
+    width: 70%;
+  }
+
+  .button-section {
+    display: flex;
+    justify-content: center;
+    gap: 4em;
+    button {
+      font-weight: 700;
+      width: 40%;
+      color: aliceblue;
+      border-radius: 15px;
+      a {
+        color: antiquewhite;
+      }
+    }
+    .check {
+      background-color: #fd6c30;
+    }
+  }
+}
